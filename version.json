@@ -1,0 +1,17 @@
+{
+  "app_name": "HIMSTrack",
+  "latest_version": "1.0.0",
+  "build_number": 1,
+  "apk_file": "releases/HIMSTrack-v1.0.0.apk",
+  "download_url": "https://github.com/yashdhama18/himstrackpublicreleases/raw/main/releases/HIMSTrack-v1.0.0.apk",
+  "size_bytes": 77369106,
+  "size_mb": 73.78,
+  "sha256": "8860BCCED21DEA8DBE3480FA1F8A36B750463CCF6E24B0B105356D0802F7B1C1",
+  "release_notes": [
+    "Batch-wise & practical sub-batch (ABC/DEF) timetable filtering",
+    "Theory & Practical attendance tracking with offline-first sync",
+    "Attendance heatmap analytics & Bunk & Leave Simulator",
+    "Morning briefing & quick Present/Absent notifications",
+    "In-app APK updater support"
+  ]
+}
