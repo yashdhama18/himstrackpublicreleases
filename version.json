@@ -1,17 +1,17 @@
 {
   "app_name": "HIMSTrack",
-  "latest_version": "1.0.0",
-  "build_number": 1,
-  "apk_file": "releases/HIMSTrack-v1.0.0.apk",
-  "download_url": "https://github.com/yashdhama18/himstrackpublicreleases/raw/main/releases/HIMSTrack-v1.0.0.apk",
-  "size_bytes": 77369106,
-  "size_mb": 73.78,
-  "sha256": "8860BCCED21DEA8DBE3480FA1F8A36B750463CCF6E24B0B105356D0802F7B1C1",
+  "latest_version": "1.0.2",
+  "build_number": 3,
+  "apk_file": "releases/HIMSTrack-v1.0.2.apk",
+  "download_url": "https://github.com/yashdhama18/himstrackpublicreleases/raw/main/releases/HIMSTrack-v1.0.2.apk",
+  "size_bytes": 77877462,
+  "size_mb": 74.27,
+  "sha256": "09357522A68541DCD5F75E9E666721026740EE9DDDD90D4D4BDBE7AFC7E345E1",
   "release_notes": [
-    "Batch-wise & practical sub-batch (ABC/DEF) timetable filtering",
-    "Theory & Practical attendance tracking with offline-first sync",
-    "Attendance heatmap analytics & Bunk & Leave Simulator",
-    "Morning briefing & quick Present/Absent notifications",
-    "In-app APK updater support"
+    "Website checkout & auto-authenticated session handoff (hi-mbbs.web.app/pay) with automatic app confirmation",
+    "Glitch-free attendance marking with background analytics sync",
+    "2G / low-internet offline-first caching & queue resilience",
+    "Class-end Present/Absent FCM notifications & dynamic Morning Briefing fixes",
+    "Full-bleed edge-to-edge splash screen & hamburger menu version badge"
   ]
 }
