@@ -1,17 +1,17 @@
 {
   "app_name": "HIMSTrack",
-  "latest_version": "1.0.2",
-  "build_number": 3,
-  "apk_file": "releases/HIMSTrack-v1.0.2.apk",
-  "download_url": "https://github.com/yashdhama18/himstrackpublicreleases/raw/main/releases/HIMSTrack-v1.0.2.apk",
-  "size_bytes": 77877462,
-  "size_mb": 74.27,
-  "sha256": "09357522A68541DCD5F75E9E666721026740EE9DDDD90D4D4BDBE7AFC7E345E1",
+  "latest_version": "1.0.3",
+  "build_number": 4,
+  "apk_file": "releases/HIMSTrack-v1.0.3.apk",
+  "download_url": "https://github.com/yashdhama18/himstrackpublicreleases/raw/main/releases/HIMSTrack-v1.0.3.apk",
+  "size_bytes": 77893562,
+  "size_mb": 74.29,
+  "sha256": "20605A46BCAFDFFCF5467845A664B2A6998D0ACEAEC824E59E62D032232C9C7C",
   "release_notes": [
-    "Website checkout & auto-authenticated session handoff (hi-mbbs.web.app/pay) with automatic app confirmation",
-    "Glitch-free attendance marking with background analytics sync",
-    "2G / low-internet offline-first caching & queue resilience",
-    "Class-end Present/Absent FCM notifications & dynamic Morning Briefing fixes",
-    "Full-bleed edge-to-edge splash screen & hamburger menu version badge"
+    "Clean editorial Home Screen UI with 7-day Week Strip calendar",
+    "Chronological Timeline class cards with segmented Present/Absent haptic pill toggle",
+    "Minimalist 4-tab Bottom Navigation & streamlined side drawer",
+    "Compact AppBar chips replacing stacked banners & refined Live/Next class island",
+    "Live Razorpay website checkout (hi-mbbs.web.app/pay) with instant app confirmation"
   ]
 }
