@@ -1,17 +1,17 @@
 {
   "app_name": "HIMSTrack",
-  "latest_version": "1.0.3",
-  "build_number": 4,
-  "apk_file": "releases/HIMSTrack-v1.0.3.apk",
-  "download_url": "https://github.com/yashdhama18/himstrackpublicreleases/raw/main/releases/HIMSTrack-v1.0.3.apk",
-  "size_bytes": 77893562,
-  "size_mb": 74.29,
-  "sha256": "20605A46BCAFDFFCF5467845A664B2A6998D0ACEAEC824E59E62D032232C9C7C",
+  "latest_version": "1.0.4",
+  "build_number": 5,
+  "apk_file": "releases/HIMSTrack-v1.0.4.apk",
+  "download_url": "https://github.com/yashdhama18/himstrackpublicreleases/raw/main/releases/HIMSTrack-v1.0.4.apk",
+  "size_bytes": 78524460,
+  "size_mb": 74.89,
+  "sha256": "21E5EB7E59769DBF64A1DD48D3275E75B735B626CBFE8D8C229BC0CAAFB19B4D",
   "release_notes": [
-    "Clean editorial Home Screen UI with 7-day Week Strip calendar",
-    "Chronological Timeline class cards with segmented Present/Absent haptic pill toggle",
-    "Minimalist 4-tab Bottom Navigation & streamlined side drawer",
-    "Compact AppBar chips replacing stacked banners & refined Live/Next class island",
-    "Live Razorpay website checkout (hi-mbbs.web.app/pay) with instant app confirmation"
+    "1-tap Native Google Sign-In on Android & Google OAuth on Web (hi-mbbs.web.app)",
+    "Unified login screen with Continue with Google + Continue with Email (Sign In, Create Account & 6-Digit Email OTP)",
+    "New-user onboarding (/complete-profile) for Roll No, Batch Year, Theory/Practical Group, Referral Code & Morning Briefing time",
+    "Google profile avatar integration across Home, Side Drawer, Profile, Web Sidebar & Admin Console",
+    "Link Google Account inside Profile settings so existing email students keep historical attendance"
   ]
 }
