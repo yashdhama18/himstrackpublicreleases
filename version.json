@@ -1,17 +1,17 @@
 {
   "app_name": "HIMSTrack",
-  "latest_version": "1.0.5",
-  "build_number": 6,
-  "apk_file": "releases/HIMSTrack-v1.0.5.apk",
-  "download_url": "https://github.com/yashdhama18/himstrackpublicreleases/raw/main/releases/HIMSTrack-v1.0.5.apk",
-  "size_bytes": 78524460,
-  "size_mb": 74.89,
-  "sha256": "530D0A986209F54FAE7A7F59EE94C072A2377CF2FB35545254EBFF37E7BEBA90",
+  "latest_version": "1.0.6",
+  "build_number": 7,
+  "apk_file": "releases/HIMSTrack-v1.0.6.apk",
+  "download_url": "https://github.com/yashdhama18/himstrackpublicreleases/raw/main/releases/HIMSTrack-v1.0.6.apk",
+  "size_bytes": 79639168,
+  "size_mb": 75.95,
+  "sha256": "7FA1AA6E929226F9F1E8C8039377336A124E3EA2E5E83A3A22F07E41974A1E6D",
   "release_notes": [
-    "Strict Super Admin vs Limited Admin role separation (Timetable & JSON, FCM Push & Inspect-only Student directory for admin)",
-    "1-tap Native Google Sign-In on Android & unified Continue with Email (Sign In, New User, 6-Digit Email Code & Reset Password)",
-    "New-user onboarding (/complete-profile) for Roll No, Batch Year, Theory/Practical Group, Morning Briefing & Referral Code",
-    "Google profile avatar integration across Home, Side Drawer, Profile, Web Sidebar & Admin Inspector",
-    "Link Google Account inside Profile settings so existing email students keep historical attendance"
+    "MBBS Batch & Schedule Rules: Practical batches strictly ABC / DEF (with A+B Batch & ABC+DEF auto-matched for both), standardized Theory/Weekly Assessment groups (Alpha, Beta, Gamma, Delta)",
+    "Weighted NMC Credit System: Saturday 2-hour sessions -> 2x Theory, Tuesday 3-hour Weekly Assessment -> 3x Theory, and AETCOM separated into its own NMC module",
+    "Dynamic Admin-Controlled Attendance Credit Rules (plus live Rule Simulator & per-class Credit/Bucket overrides across Web & Mobile)",
+    "Native Android APK Export (/export) via MediaStore.Downloads & FileProvider (Save, Save & Open, Share in PDF/CSV/HTML/JSON with Credit weights)",
+    "Super-Admin Dynamic RBAC Matrix & Custom Staff Posts: Tick/untick granular checkboxes for Admin or create new Staff Posts enforced by Postgres RLS"
   ]
 }
